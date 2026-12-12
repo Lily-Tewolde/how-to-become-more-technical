@@ -10,7 +10,7 @@
 
 ## Why this matters
 
-When I built a grocery MCP for my own account, the hardest part wasn't the code. It was deciding what Claude should be allowed to do. Claude will use whatever's on the menu, so the menu is where you make it useful and where you keep it safe.
+When I built a grocery MCP for my own account, the hardest part wasn't the code. It was deciding what Claude should be allowed to do. Claude can use anything on the menu, so what you put on the menu decides what Claude can do.
 
 A few small, clear tools work better than lots of overlapping ones. Claude has to pick the right tool from a description, so every extra tool is one more chance to pick the wrong one.
 
@@ -104,4 +104,4 @@ Claude has to read every result. Smaller results are faster, cheaper and leave l
 
 ---
 
-**Next: [Part 3 (Build it with Claude Code)](part-3-build-it.md)** | [Back to the extra](README.md)
+**Next: [Part 3 (Build it with Claude Code)](part-3-build-it.md)** | [Back to the lesson](README.md)
