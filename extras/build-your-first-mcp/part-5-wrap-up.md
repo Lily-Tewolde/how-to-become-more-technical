@@ -17,7 +17,7 @@
 
 Building an MCP made AI tools click for me. A connector isn't magic. It's a menu someone wrote, and Claude reads it to decide what to do. Once I'd written one, I started reading every connector's tools before turning it on.
 
-The other thing: the scary parts were never the code. They were the decisions. What can it change? What happens if it's wrong? Who else can reach it? I answered those first, and the build got a lot calmer.
+The other thing: the scary parts were never the code. They were the decisions. What can it change? What happens if it's wrong? Who else can reach it? I answered those first.
 
 ## You're done when
 
@@ -67,4 +67,4 @@ Anyone who finds the address can try it. Put a real login like OAuth in front of
 
 ---
 
-[Back to the extra](README.md) | [Back to the hub home](../../README.md)
+[Back to the lesson](README.md) | [Back to the hub home](../../README.md)
