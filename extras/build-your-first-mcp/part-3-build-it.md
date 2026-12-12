@@ -14,7 +14,7 @@ You build an MCP server the same way you built the salon assistant in [Lesson 5]
 
 ## How it works
 
-The official MCP Python SDK does the protocol work for you. You write normal Python functions, and a decorator turns each one into a tool:
+The official MCP Python SDK does the protocol work for you. You write normal Python functions, and one line above each function turns it into a tool:
 
 ```python
 from mcp.server.mcpserver import MCPServer
@@ -31,7 +31,7 @@ if __name__ == "__main__":
     mcp.run()
 ```
 
-The function name becomes the tool's name. The docstring becomes its description. The inputs and their types become the input schema. `mcp.run()` starts the server on stdio, so a host can start it on your computer.
+The function name becomes the tool's name. The docstring becomes its description. Its inputs become what the AI app has to fill in. `mcp.run()` starts the server on stdio, so a host can start it on your computer.
 
 ## Do it (step by step)
 
@@ -171,4 +171,4 @@ A rule is something Claude reads and usually follows. A tool that doesn't exist 
 
 ---
 
-**Next: [Part 4 (Make it safe to use for real)](part-4-make-it-safe.md)** | [Back to the extra](README.md)
+**Next: [Part 4 (Make it safe to use for real)](part-4-make-it-safe.md)** | [Back to the lesson](README.md)

@@ -1,6 +1,6 @@
 # Corner Basket MCP server
 
-<!-- Starter CLAUDE.md from the "Build an MCP" extra in how-to-become-more-technical.
+<!-- Starter CLAUDE.md from the "How to build an MCP" lesson in how-to-become-more-technical.
      Copy this into the root of your project and rename it to CLAUDE.md.
      Claude Code reads it at the start of every session.
      Change anything in it to match what you're building. -->

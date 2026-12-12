@@ -1,6 +1,6 @@
 # How do I build an MCP?
 
-An MCP server is a small program that gives Claude a menu of actions it can take in another app, like searching a store or adding to a cart. In this extra, you'll learn how MCP works, plan the actions for a made-up grocery store called Corner Basket, build it with Claude Code, connect it to Claude and make it safe to use for real.
+An MCP server is a small program that gives Claude a menu of actions it can take in another app, like searching a store or adding to a cart. In this lesson, you'll learn how MCP works, plan the actions for a made-up grocery store called Corner Basket, build it with Claude Code, connect it to Claude and make it safe to use for real.
 
 ![Level: Intermediate](https://img.shields.io/badge/Level-Intermediate-blue) ![Type: Build](https://img.shields.io/badge/Type-Build-blue) ![Time: 80 min](https://img.shields.io/badge/Time-80%20min-orange) ![Last checked: 2026-12](https://img.shields.io/badge/Last%20checked-2026--12-lightgrey)
 
@@ -21,7 +21,7 @@ An MCP server is a small program that gives Claude a menu of actions it can take
 - Node.js, only if you want to try the MCP Inspector in Part 3
 
 **What you'll learn:**
-- What MCP is, and the words people use for it: host, client, server, tools, resources and prompts
+- What an MCP server is, how it connects an AI app to your other tools, and the terms product and engineering teams use for it
 - How to plan a small set of tools Claude can actually use well
 - How to build an MCP server with Claude Code, test it and connect it to Claude
 - What I learned building a grocery MCP for my own account, and how to make yours safe

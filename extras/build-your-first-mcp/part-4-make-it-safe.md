@@ -10,7 +10,7 @@
 
 ## Why this matters
 
-Corner Basket is made up, so nothing can go wrong. When I built an MCP for my real grocery account, every tool could change a real order with my real money behind it. The code was mostly the same. The care around it was not.
+Corner Basket is made up, so nothing can go wrong. When I built an MCP for my real grocery account, every tool could change a real order with my real money behind it. The code was mostly the same, but I had to be a lot more careful around it.
 
 None of this needs you to be an engineer. It's a set of decisions, and you can make them before you write a line.
 
@@ -26,7 +26,7 @@ Do the same for anything with money, sending or deleting in it. Leave the final 
 
 The thing that surprised me most: after I placed an order, the store kept the same cart open, linked to the placed order. So when Claude changed a quantity, it went straight into my real order, not a new cart.
 
-Find out what state you're changing before you change it. If a tool can touch something important, have it say so in its result, like "this changed a placed order", so Claude tells you. And when you test on your real account, read freely, but ask before changing anything.
+Before a tool changes something, find out exactly what it's changing. If a tool can touch something important, have it say so in its result, like "this changed a placed order", so Claude tells you. And when you test on your real account, read freely, but ask before changing anything.
 
 ### 3. Your login never goes in the code
 
@@ -58,7 +58,7 @@ That's also how the reference tests here work: they call the tools directly, wit
 
 To use my MCP from the Claude app on my phone, it had to run online, using the Streamable HTTP transport from [Part 1](part-1-how-mcp-works.md). Online, anyone who finds the address can try it. So:
 - **It needs a real login in front of it.** Claude's custom connectors sign in with OAuth, the same kind of "sign in with" flow you've used on other sites.
-- **Lock it to you.** Mine has a list of allowed accounts, which is just mine. An empty list lets nobody in, so a mistake fails closed.
+- **Lock it to you.** Mine has a list of allowed accounts, which is just mine. An empty list lets nobody in, so if I set it up wrong, it locks everyone out instead of letting everyone in.
 - **Put a hard cap on the bill.** My cloud project turns its own billing off if it ever goes over $1 in a month. The first version counted the free tier as spending and shut everything off with a real bill of $0, so test your cap the way you test your code.
 
 <details>
@@ -106,4 +106,4 @@ The tests can't change your real account, they run fast and they don't fail just
 
 ---
 
-**Next: [Part 5 (Wrap up)](part-5-wrap-up.md)** | [Back to the extra](README.md)
+**Next: [Part 5 (Wrap up)](part-5-wrap-up.md)** | [Back to the lesson](README.md)
