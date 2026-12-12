@@ -56,7 +56,7 @@ That's also how the reference tests here work: they call the tools directly, wit
 
 ### 6. Online means locked down
 
-To use my MCP from the Claude app on my phone, it had to run online, the Streamable HTTP option from [Part 1](part-1-how-mcp-works.md). Online, anyone who finds the address can try it. So:
+To use my MCP from the Claude app on my phone, it had to run online, using the Streamable HTTP transport from [Part 1](part-1-how-mcp-works.md). Online, anyone who finds the address can try it. So:
 - **It needs a real login in front of it.** Claude's custom connectors sign in with OAuth, the same kind of "sign in with" flow you've used on other sites.
 - **Lock it to you.** Mine has a list of allowed accounts, which is just mine. An empty list lets nobody in, so if I set it up wrong, it locks everyone out instead of letting everyone in.
 - **Put a hard cap on the bill.** My cloud project turns its own billing off if it ever goes over $1 in a month. The first version counted the free tier as spending and shut everything off with a real bill of $0, so test your cap the way you test your code.
