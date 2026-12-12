@@ -12,7 +12,7 @@
 
 Claude is great at reading and writing, but on its own it can't see your apps. It can't check your calendar, search a store or add something to a cart. MCP, short for Model Context Protocol, is the shared way apps let Claude do those things.
 
-Before MCP, every AI app needed its own custom connection to every other app. Now you build one MCP server, and any app that speaks MCP can use it, like Claude, Claude Code, Cursor or VS Code.
+Before MCP, every AI app needed its own custom connection to every other app. Now you build one MCP server, and any app that supports MCP can use it, like Claude, Claude Code, Cursor or VS Code.
 
 When you add a connector in Claude, you're adding an MCP server someone built. Once you know how they work, you can build your own.
 
@@ -23,16 +23,16 @@ When you add a connector in Claude, you're adding an MCP server someone built. O
 There are three pieces in every MCP setup ([MCP docs, Architecture overview](https://modelcontextprotocol.io/docs/learn/architecture)):
 1. **The host** is the AI app you're using, like Claude or Claude Code.
 2. **The client** is the part inside the host that keeps a connection open to one server. The host makes one client for each server it connects to.
-3. **The server** is the program that gives the host something to use. That's what you'll build.
+3. **The server** is the program that gives Claude actions it can take in another app. That's what you'll build.
 
 ### What a server can offer
 
 A server can offer three kinds of things:
-1. **Tools** are actions Claude can take, like `search_products` or `add_to_cart`. The docs call them "executable functions that AI applications can invoke to perform actions".
+1. **Tools** are actions Claude can take, like `search_products` or `add_to_cart`. The docs call them "executable functions that AI applications can invoke to perform actions", which means code the AI app can run to get something done.
 2. **Resources** are things Claude can read for context, like a file or a product list.
 3. **Prompts** are ready-made templates a person can pick, like "plan my weekly groceries".
 
-Most servers start with tools, and this extra only builds tools.
+Most servers start with tools, so that's all this lesson builds.
 
 ### Where a server runs
 
@@ -97,4 +97,4 @@ From the tool's name and description. That's why writing clear descriptions matt
 
 ---
 
-**Next: [Part 2 (Plan your tools)](part-2-plan-your-tools.md)** | [Back to the extra](README.md)
+**Next: [Part 2 (Plan your tools)](part-2-plan-your-tools.md)** | [Back to the lesson](README.md)
