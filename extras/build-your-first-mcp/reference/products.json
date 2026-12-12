@@ -1,0 +1,12 @@
+[
+  {"id": "p1", "name": "Bananas, bunch of 6", "price": 1.99, "aisle": "Produce", "in_stock": true},
+  {"id": "p2", "name": "Honeycrisp apples, 3 lb bag", "price": 6.49, "aisle": "Produce", "in_stock": true},
+  {"id": "p3", "name": "Baby spinach, 312 g", "price": 4.29, "aisle": "Produce", "in_stock": false},
+  {"id": "p4", "name": "Large eggs, dozen", "price": 4.99, "aisle": "Dairy", "in_stock": true},
+  {"id": "p5", "name": "Greek yogurt, plain, 750 g", "price": 5.49, "aisle": "Dairy", "in_stock": true},
+  {"id": "p6", "name": "Oat milk, 1.75 L", "price": 4.79, "aisle": "Dairy", "in_stock": true},
+  {"id": "p7", "name": "Sourdough loaf", "price": 5.99, "aisle": "Bakery", "in_stock": true},
+  {"id": "p8", "name": "Brown rice, 2 kg", "price": 6.99, "aisle": "Pantry", "in_stock": true},
+  {"id": "p9", "name": "Pasta, penne, 900 g", "price": 2.49, "aisle": "Pantry", "in_stock": true},
+  {"id": "p10", "name": "Marinara sauce, 650 mL", "price": 3.99, "aisle": "Pantry", "in_stock": true}
+]
