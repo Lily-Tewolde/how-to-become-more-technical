@@ -46,6 +46,14 @@ Fork this repo and tick the boxes as you go.
 | [ ] | 12 | [Red teaming](12-red-teaming/) | Advanced | 80 min |
 | [ ] | 13 | [When AI mistakes are expensive](13-when-ai-mistakes-are-expensive/) | Advanced | 80 min |
 
+## Extra learning
+
+Extras build on the lessons, for when you want to go further. Do them in any order once you've done the lessons they list.
+
+| | Extra | Level | Time |
+|---|---|---|---|
+| [ ] | [How to build an MCP](extras/build-your-first-mcp/) | Intermediate | 80 min |
+
 ## Reference
 
 Keep these open while you learn, or come back to them before an interview.
