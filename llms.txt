@@ -127,6 +127,15 @@ Every lesson uses the same running example, an AI booking assistant for a made-u
 - [Part 5, Putting it together on a telehealth intake assistant](https://github.com/Lily-Tewolde/how-to-become-more-technical/blob/main/13-when-ai-mistakes-are-expensive/part-5-telehealth-example.md): You'll put the whole lesson together on one made-up product, so you can see how the pieces fit.
 - [Part 6, Wrap up](https://github.com/Lily-Tewolde/how-to-become-more-technical/blob/main/13-when-ai-mistakes-are-expensive/part-6-wrap-up.md): You'll check your work against the list, try the challenge and practise the questions you'd get in an interview.
 
+## Extra, How to build an MCP
+
+- [Extra home](https://github.com/Lily-Tewolde/how-to-become-more-technical/blob/main/extras/build-your-first-mcp/README.md): What an MCP server is, how to plan its tools, how to build and connect one with Claude Code, and how to make it safe for a real account, using a made-up grocery store called Corner Basket. Intermediate, 80 min.
+- [Part 1, How MCP works](https://github.com/Lily-Tewolde/how-to-become-more-technical/blob/main/extras/build-your-first-mcp/part-1-how-mcp-works.md): You'll learn what MCP is, the host, client and server, tools, resources and prompts, and what happens when Claude uses a tool.
+- [Part 2, Plan your tools](https://github.com/Lily-Tewolde/how-to-become-more-technical/blob/main/extras/build-your-first-mcp/part-2-plan-your-tools.md): You'll pick Corner Basket's tools, write descriptions Claude can use, and decide what the server must never do.
+- [Part 3, Build it with Claude Code](https://github.com/Lily-Tewolde/how-to-become-more-technical/blob/main/extras/build-your-first-mcp/part-3-build-it.md): You'll build the server one tool at a time, test it in the MCP Inspector and connect it to Claude.
+- [Part 4, Make it safe to use for real](https://github.com/Lily-Tewolde/how-to-become-more-technical/blob/main/extras/build-your-first-mcp/part-4-make-it-safe.md): You'll learn what changes when an MCP touches a real account, from never paying to locking an online server to your own account.
+- [Part 5, Wrap up](https://github.com/Lily-Tewolde/how-to-become-more-technical/blob/main/extras/build-your-first-mcp/part-5-wrap-up.md): You'll check your server against the list, add a remove_from_cart tool as the challenge and practise interview questions.
+
 ## Reference
 
 - [Reference index](https://github.com/Lily-Tewolde/how-to-become-more-technical/blob/main/reference/README.md): The four reference pages and what each is for
@@ -154,3 +163,4 @@ Every lesson uses the same running example, an AI booking assistant for a made-u
 - [guardrails-checklist.md](https://github.com/Lily-Tewolde/how-to-become-more-technical/blob/main/11-guardrails/guardrails-checklist.md): Supporting file for Lesson 11, Guardrails
 - [red-team-cases.csv](https://github.com/Lily-Tewolde/how-to-become-more-technical/blob/main/12-red-teaming/red-team-cases.csv): Supporting file for Lesson 12, Red teaming
 - [never-list-template.md](https://github.com/Lily-Tewolde/how-to-become-more-technical/blob/main/13-when-ai-mistakes-are-expensive/never-list-template.md): Supporting file for Lesson 13, When AI mistakes are expensive
+- [starter-CLAUDE.md](https://github.com/Lily-Tewolde/how-to-become-more-technical/blob/main/extras/build-your-first-mcp/starter-CLAUDE.md): Supporting file for the extra, How to build an MCP
